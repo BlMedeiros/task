@@ -1,7 +1,9 @@
 package com.tasklist.task.application.controller;
 
+import com.tasklist.task.application.dto.CreateTaskRequest;
 import com.tasklist.task.domain.service.TaskService;
-    import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.http.RequestEntity;
+import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
@@ -14,5 +16,7 @@ public class TaskController {
         this.taskService = taskService;
     }
 
+    public RequestEntity<Void> createTask(CreateTaskRequest request) {
 
+    }
 }
