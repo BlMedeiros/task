@@ -1,7 +1,7 @@
-package com.tasklist.task.model;
+package com.tasklist.task.domain.model;
 
 
-import com.tasklist.task.model.enums.Priority;
+import com.tasklist.task.domain.model.enums.Priority;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.NotBlank;
 import lombok.AllArgsConstructor;

@@ -1,4 +1,4 @@
-package com.tasklist.task.model.enums;
+package com.tasklist.task.domain.model.enums;
 
 public enum Priority {
     LOW,
